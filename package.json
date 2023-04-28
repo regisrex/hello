@@ -12,10 +12,10 @@
   "license": "MIT",
   "private": true,
   "scripts": {
-    "dev:api": "cd api && yarn start:dev",
-    "dev:web": "cd web && yarn dev",
-    "dev": "concurrently \"cd api && yarn start:dev\"  \"cd web && yarn dev \"",
-    "build": "concurrently \"cd api && yarn build\"  \"cd web && yarn build \"",
+    "dev:api": "node init && cd api && yarn start:dev",
+    "dev:web": "node init && cd web && yarn dev",
+    "dev": "node init && concurrently \"cd api && yarn start:dev\"  \"cd web && yarn dev \"",
+    "build": "node init && concurrently \"cd api && yarn build\"  \"cd web && yarn build \"",
     "prepare": "husky install",
     "lint": "concurrently \"cd api && yarn lint\"  \"cd web && yarn lint \""
   },
